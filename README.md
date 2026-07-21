@@ -141,9 +141,3 @@ MIT
 ## Changelog
 
 See [CHANGELOG.md](CHANGELOG.md) for release notes and version history.
-
-## About `index.php`
-
-The `index.php` file is only needed for local examples or quick manual testing. It does not affect package publishing.
-
-If you publish the library to Packagist, you can keep `index.php` as a demo entry point, or remove it if you want a cleaner package root.
