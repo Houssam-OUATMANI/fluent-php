@@ -1,6 +1,6 @@
 <?php
 
-use App\Fluent;
+use HoussamOuatmani\FluentPhp\Fluent;
 
 describe("Arr", function () {
 

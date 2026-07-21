@@ -1,6 +1,6 @@
 <?php
 
-namespace App;
+namespace HoussamOuatmani\FluentPhp;
 
 final class Str
 {

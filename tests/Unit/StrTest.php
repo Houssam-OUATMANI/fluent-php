@@ -1,7 +1,7 @@
 <?php
 
-use App\Fluent;
-use App\Arr;
+use HoussamOuatmani\FluentPhp\Arr;
+use HoussamOuatmani\FluentPhp\Fluent;
 
 describe("Str", function () {
 

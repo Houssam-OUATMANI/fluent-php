@@ -15,7 +15,7 @@ composer require houssam-ouatmani/fluent-php
 ### String helper
 
 ```php
-use App\Fluent;
+use HoussamOuatmani\FluentPhp\Fluent;
 
 $formatted = Fluent::str(' hello world ')
     ->trim()

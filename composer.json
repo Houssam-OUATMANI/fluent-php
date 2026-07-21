@@ -14,7 +14,7 @@
   },
   "autoload": {
     "psr-4": {
-      "App\\": "src/"
+      "HoussamOuatmani\\FluentPhp\\": "src/"
     }
   },
   "autoload-dev": {
