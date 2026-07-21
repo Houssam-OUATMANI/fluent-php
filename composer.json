@@ -1,0 +1,33 @@
+{
+  "name": "houssam-ouatmani/fluent-php",
+  "description": "A lightweight PHP fluent helper library for strings, numbers, and arrays.",
+  "type": "library",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "Houssam OUATMANI",
+      "email": "ouatmanihoussam@gmail.com"
+    }
+  ],
+  "require": {
+    "php": "^8.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "App\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Tests\\": "tests/"
+    }
+  },
+  "require-dev": {
+    "pestphp/pest": "^4.7"
+  },
+  "config": {
+    "allow-plugins": {
+      "pestphp/pest-plugin": true
+    }
+  }
+}
